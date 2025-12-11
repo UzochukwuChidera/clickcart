@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/clickcart/static/css/main.0205e135.css",
+    "main.js": "/clickcart/static/js/main.588b8757.js",
+    "static/js/453.403c1fab.chunk.js": "/clickcart/static/js/453.403c1fab.chunk.js",
+    "index.html": "/clickcart/index.html",
+    "main.0205e135.css.map": "/clickcart/static/css/main.0205e135.css.map",
+    "main.588b8757.js.map": "/clickcart/static/js/main.588b8757.js.map",
+    "453.403c1fab.chunk.js.map": "/clickcart/static/js/453.403c1fab.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0205e135.css",
+    "static/js/main.588b8757.js"
+  ]
+}
